@@ -1,1 +1,1 @@
-# Voice-Controlled-AI-Moderator-for-Twitch-Kick-Streamers
+# Voice-Controlled AI Moderator for Twitch Streamers
